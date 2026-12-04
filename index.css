@@ -54,7 +54,7 @@ header{
 
 
 .middle-section-title > h1{
-    fontext-align: center;
+    text-align: center;
     font-size: 24px;
     font-weight: 700;
     color: #ABABAB;
@@ -62,7 +62,7 @@ header{
 
 
 .middle-section-title > h2{
-    fontext-align: center;
+        text-align: center;
     font-size: 45px;
     font-weight: 700;
     color: black;
